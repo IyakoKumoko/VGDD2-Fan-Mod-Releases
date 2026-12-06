@@ -1,12 +1,12 @@
 {
  "format": 1,
- "written": "2026-12-06T09:55:16Z",
+ "written": "2026-12-06T17:14:47Z",
  "repo": "Shonagon-Sei/VGDD2-Fan-Mod-Releases",
  "channels": {
   "beta": {
-   "version": "DZ-BT13.3.3",
-   "tag": "DZ-BT13.3.3",
-   "page": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT13.3.3",
+   "version": "DZ-BT13.3.4",
+   "tag": "DZ-BT13.3.4",
+   "page": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT13.3.4",
    "known": [
     "DZ-BT12.0.1",
     "DZ-BT12.1.0",
@@ -50,28 +50,30 @@
     "DZ-BT13.2.4",
     "DZ-BT13.3.0",
     "DZ-BT13.3.1",
-    "DZ-BT13.3.2"
+    "DZ-BT13.3.2",
+    "DZ-BT13.3.3"
    ],
-   "lobby_tag": "dd2fan.95",
+   "lobby_tag": "dd2fan.96",
    "zips": [
     {
      "kind": "fix",
-     "name": "VGDD2-Fan-Mod-DZ-BT13.3.3-fix-for-DZ-BT13.3.0-and-DZ-BT13.3.1-and-DZ-BT13.3.2.zip",
-     "size": 116855492,
-     "sha256": "907ba3e586d240514da303688d019d5e132a64e8a01088f57c10a8cae66ebc28",
-     "url": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.3.3/VGDD2-Fan-Mod-DZ-BT13.3.3-fix-for-DZ-BT13.3.0-and-DZ-BT13.3.1-and-DZ-BT13.3.2.zip",
+     "name": "VGDD2-Fan-Mod-DZ-BT13.3.4-fix-for-DZ-BT13.3.0-and-DZ-BT13.3.1-and-DZ-BT13.3.2-and-DZ-BT13.3.3.zip",
+     "size": 731372890,
+     "sha256": "22b9c7374bd2c2bd7d967d24475b91615dcce815f7e161802606f78e3d625fa5",
+     "url": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.3.4/VGDD2-Fan-Mod-DZ-BT13.3.4-fix-for-DZ-BT13.3.0-and-DZ-BT13.3.1-and-DZ-BT13.3.2-and-DZ-BT13.3.3.zip",
      "from": [
       "DZ-BT13.3.0",
       "DZ-BT13.3.1",
-      "DZ-BT13.3.2"
+      "DZ-BT13.3.2",
+      "DZ-BT13.3.3"
      ]
     },
     {
      "kind": "update",
-     "name": "VGDD2-Fan-Mod-DZ-BT13.3.3-update-from-DZ-BT13.0.0.zip",
-     "size": 1285844400,
-     "sha256": "4a4356caadedacf26aa456517538530da6508ed826e7fcbc147c6fab56128c49",
-     "url": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.3.3/VGDD2-Fan-Mod-DZ-BT13.3.3-update-from-DZ-BT13.0.0.zip",
+     "name": "VGDD2-Fan-Mod-DZ-BT13.3.4-update-from-DZ-BT13.0.0.zip",
+     "size": 1900206487,
+     "sha256": "e2c09c789946412a31414dc937c37b76236cb9feb633784b75752f6eb120c482",
+     "url": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.3.4/VGDD2-Fan-Mod-DZ-BT13.3.4-update-from-DZ-BT13.0.0.zip",
      "from": [
       "DZ-BT13.0.0",
       "DZ-BT13.0.1",
@@ -91,7 +93,8 @@
       "DZ-BT13.2.4",
       "DZ-BT13.3.0",
       "DZ-BT13.3.1",
-      "DZ-BT13.3.2"
+      "DZ-BT13.3.2",
+      "DZ-BT13.3.3"
      ]
     }
    ]
@@ -120,5 +123,5 @@
    ]
   }
  },
- "sig": "3d8b5f2789e97374fe59048c3cdfd7da531544aa1cd5eae398e78f83ba84f7950e0d15eb8e3e67cf9e11345a456753da89fab9de90b155636f7f709f10f8c80c"
+ "sig": "52f3584207a2e393e09b7a0df2ab0859730abee795ca63d661477eff7243a929890bd7d2ccb020ef28b0452d9e9580b3bc9fcc3053237ea3c371c97a3c048706"
 }
