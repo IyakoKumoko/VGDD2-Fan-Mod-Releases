@@ -1,12 +1,12 @@
 {
  "format": 1,
- "written": "2026-12-07T09:11:08Z",
- "repo": "Shonagon-Sei/VGDD2-Fan-Mod-Releases",
+ "written": "2026-12-08T09:56:31Z",
+ "repo": "IyakoKumoko/VGDD2-Fan-Mod-Releases",
  "channels": {
   "beta": {
-   "version": "DZ-BT13.3.5",
-   "tag": "DZ-BT13.3.5",
-   "page": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT13.3.5",
+   "version": "DZ-BT13.4.0",
+   "tag": "DZ-BT13.4.0",
+   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT13.4.0",
    "known": [
     "DZ-BT12.0.1",
     "DZ-BT12.1.0",
@@ -52,30 +52,32 @@
     "DZ-BT13.3.1",
     "DZ-BT13.3.2",
     "DZ-BT13.3.3",
-    "DZ-BT13.3.4"
+    "DZ-BT13.3.4",
+    "DZ-BT13.3.5"
    ],
-   "lobby_tag": "dd2fan.96",
+   "lobby_tag": "dd2fan.01",
    "zips": [
     {
      "kind": "fix",
-     "name": "VGDD2-Fan-Mod-DZ-BT13.3.5-fix-for-DZ-BT13.3.0-and-DZ-BT13.3.1-and-DZ-BT13.3.2-and-DZ-BT13.3.3-and-DZ-BT13.3.4.zip",
-     "size": 731505535,
-     "sha256": "a1c1b6d5695f0a12166e6e131c961c56ec13f8c76df994e0b05c594ed3fc0d02",
-     "url": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.3.5/VGDD2-Fan-Mod-DZ-BT13.3.5-fix-for-DZ-BT13.3.0-and-DZ-BT13.3.1-and-DZ-BT13.3.2-and-DZ-BT13.3.3-and-DZ-BT13.3.4.zip",
+     "name": "VGDD2-Fan-Mod-DZ-BT13.4.0-fix-for-DZ-BT13.3.0-and-DZ-BT13.3.1-and-DZ-BT13.3.2-and-DZ-BT13.3.3-and-DZ-BT13.3.4-and-DZ-BT13.3.5.zip",
+     "size": 731689991,
+     "sha256": "6496a2e5a4c8793a80a58f8552e7009a840e1cef1b4815603bf30c5640c4eb6b",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.4.0/VGDD2-Fan-Mod-DZ-BT13.4.0-fix-for-DZ-BT13.3.0-and-DZ-BT13.3.1-and-DZ-BT13.3.2-and-DZ-BT13.3.3-and-DZ-BT13.3.4-and-DZ-BT13.3.5.zip",
      "from": [
       "DZ-BT13.3.0",
       "DZ-BT13.3.1",
       "DZ-BT13.3.2",
       "DZ-BT13.3.3",
-      "DZ-BT13.3.4"
+      "DZ-BT13.3.4",
+      "DZ-BT13.3.5"
      ]
     },
     {
      "kind": "update",
-     "name": "VGDD2-Fan-Mod-DZ-BT13.3.5-update-from-DZ-BT13.0.0.zip",
-     "size": 1900326526,
-     "sha256": "6b1a2c2709c03289229600a1fdd10e3a197f32cdbd5c6e3f418ed9870b17bbff",
-     "url": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.3.5/VGDD2-Fan-Mod-DZ-BT13.3.5-update-from-DZ-BT13.0.0.zip",
+     "name": "VGDD2-Fan-Mod-DZ-BT13.4.0-update-from-DZ-BT13.0.0.zip",
+     "size": 1900494703,
+     "sha256": "81491ceeec5530d52ba46ae2e04e3099b7bc4c0c07e192dd43924a48cbfd877f",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.4.0/VGDD2-Fan-Mod-DZ-BT13.4.0-update-from-DZ-BT13.0.0.zip",
      "from": [
       "DZ-BT13.0.0",
       "DZ-BT13.0.1",
@@ -97,7 +99,8 @@
       "DZ-BT13.3.1",
       "DZ-BT13.3.2",
       "DZ-BT13.3.3",
-      "DZ-BT13.3.4"
+      "DZ-BT13.3.4",
+      "DZ-BT13.3.5"
      ]
     }
    ]
@@ -105,7 +108,7 @@
   "stable": {
    "version": "DZ-BT11.3.2",
    "tag": "DZ-BT11.3.2",
-   "page": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT11.3.2",
+   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT11.3.2",
    "known": [
     "DZ-BT11.3.0",
     "DZ-BT11.3.1"
@@ -117,7 +120,7 @@
      "name": "VGDD2-Fan-Mod-DZ-BT11.3.2-update-from-DZ-BT11.3.0.zip",
      "size": 160359088,
      "sha256": "a959b1dbcd04b8637af4b9fe435485a5fb63e90affc32af86828358ee4386765",
-     "url": "https://github.com/Shonagon-Sei/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT11.3.2/VGDD2-Fan-Mod-DZ-BT11.3.2-update-from-DZ-BT11.3.0.zip",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT11.3.2/VGDD2-Fan-Mod-DZ-BT11.3.2-update-from-DZ-BT11.3.0.zip",
      "from": [
       "DZ-BT11.3.0",
       "DZ-BT11.3.1"
@@ -126,5 +129,5 @@
    ]
   }
  },
- "sig": "25a12cc29eda7baacc24c1ae3e2c589986f474fa20ab53a36359a87d6c228463d112c65ec22f1092ab61bcf8b5ea4ba19e8e9b1579b1911fc03d6b91b1312d0d"
+ "sig": "81bc438ee2fa8e71ef13214a3353261fc0f3ed42c579acb410582488893a2c86faf3e569dd71f5208c42f34ef36023b41265cdf566057f0d1ec1a5cd54630b00"
 }
