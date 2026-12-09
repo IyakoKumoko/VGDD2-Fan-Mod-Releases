@@ -1,12 +1,12 @@
 {
  "format": 1,
- "written": "2026-12-09T11:13:10Z",
+ "written": "2026-12-09T13:16:57Z",
  "repo": "IyakoKumoko/VGDD2-Fan-Mod-Releases",
  "channels": {
   "beta": {
-   "version": "DZ-BT13.5.0",
-   "tag": "DZ-BT13.5.0",
-   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT13.5.0",
+   "version": "DZ-BT13.5.1",
+   "tag": "DZ-BT13.5.1",
+   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT13.5.1",
    "known": [
     "DZ-BT12.0.1",
     "DZ-BT12.1.0",
@@ -54,26 +54,27 @@
     "DZ-BT13.3.3",
     "DZ-BT13.3.4",
     "DZ-BT13.3.5",
-    "DZ-BT13.4.0"
+    "DZ-BT13.4.0",
+    "DZ-BT13.5.0"
    ],
-   "lobby_tag": "dd2fan.02",
+   "lobby_tag": "dd2fan.03",
    "zips": [
     {
      "kind": "fix",
-     "name": "VGDD2-Fan-Mod-DZ-BT13.5.0-fix-for-DZ-BT13.4.0.zip",
-     "size": 137159659,
-     "sha256": "b0f2bda4e4753a40a90d82340d075875d2850b7b26ee8ddcc94b5b66aafd27df",
-     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.5.0/VGDD2-Fan-Mod-DZ-BT13.5.0-fix-for-DZ-BT13.4.0.zip",
+     "name": "VGDD2-Fan-Mod-DZ-BT13.5.1-fix-for-DZ-BT13.5.0.zip",
+     "size": 2774851,
+     "sha256": "de031b4447ab036052e8e99aee9b1a415214d0e9df2df7336d012a58a62dc788",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.5.1/VGDD2-Fan-Mod-DZ-BT13.5.1-fix-for-DZ-BT13.5.0.zip",
      "from": [
-      "DZ-BT13.4.0"
+      "DZ-BT13.5.0"
      ]
     },
     {
      "kind": "update",
-     "name": "VGDD2-Fan-Mod-DZ-BT13.5.0-update-from-DZ-BT13.3.0.zip",
-     "size": 833174829,
-     "sha256": "0243d5161f3876dfff007a17a684f6c685cb9ba68e63c0421894b31a0ad7ee69",
-     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.5.0/VGDD2-Fan-Mod-DZ-BT13.5.0-update-from-DZ-BT13.3.0.zip",
+     "name": "VGDD2-Fan-Mod-DZ-BT13.5.1-update-from-DZ-BT13.3.0.zip",
+     "size": 833178564,
+     "sha256": "3f36774b9156fd3a37e5e482759181afd0275d10a525d3c1689ec0fc29b3b986",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT13.5.1/VGDD2-Fan-Mod-DZ-BT13.5.1-update-from-DZ-BT13.3.0.zip",
      "from": [
       "DZ-BT13.3.0",
       "DZ-BT13.3.1",
@@ -81,7 +82,8 @@
       "DZ-BT13.3.3",
       "DZ-BT13.3.4",
       "DZ-BT13.3.5",
-      "DZ-BT13.4.0"
+      "DZ-BT13.4.0",
+      "DZ-BT13.5.0"
      ]
     }
    ]
@@ -110,5 +112,5 @@
    ]
   }
  },
- "sig": "46b6d4c9601fee1f220abffd98646e24a16dac914db8f1b7a30541de96893abf2dfc96ec684600214245692cd79f158fe1aa8bb89bf068a72ab8df13fd87a30c"
+ "sig": "107d8597916b194e43c0215b578a597536e6006894ee56d8e50765099e1dadd2b7eb4b0116636a40ccac118c5bad157442afe4837386a7e600844527afe0f10d"
 }
