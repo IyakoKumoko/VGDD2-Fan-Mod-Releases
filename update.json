@@ -1,12 +1,12 @@
 {
  "format": 1,
- "written": "2026-12-15T04:45:30Z",
+ "written": "2026-12-15T15:01:20Z",
  "repo": "IyakoKumoko/VGDD2-Fan-Mod-Releases",
  "channels": {
   "beta": {
-   "version": "DZ-BT14.0.2",
-   "tag": "DZ-BT14.0.2",
-   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT14.0.2",
+   "version": "DZ-BT14.0.3",
+   "tag": "DZ-BT14.0.3",
+   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT14.0.3",
    "known": [
     "DZ-BT12.0.1",
     "DZ-BT12.1.0",
@@ -64,27 +64,29 @@
     "DZ-BT13.5.6",
     "DZ-BT13.5.7",
     "DZ-BT14.0.0",
-    "DZ-BT14.0.1"
+    "DZ-BT14.0.1",
+    "DZ-BT14.0.2"
    ],
-   "lobby_tag": "dd2fan.10",
+   "lobby_tag": "dd2fan.11",
    "zips": [
     {
      "kind": "fix",
-     "name": "VGDD2-Fan-Mod-DZ-BT14.0.2-fix-for-DZ-BT14.0.0-and-DZ-BT14.0.1.zip",
-     "size": 18457694,
-     "sha256": "41fb30b0559dba631ba3a81961e9060174fd21cf9650f079cef026cfc10b6fde",
-     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT14.0.2/VGDD2-Fan-Mod-DZ-BT14.0.2-fix-for-DZ-BT14.0.0-and-DZ-BT14.0.1.zip",
+     "name": "VGDD2-Fan-Mod-DZ-BT14.0.3-fix-for-DZ-BT14.0.0-and-DZ-BT14.0.1-and-DZ-BT14.0.2.zip",
+     "size": 63700863,
+     "sha256": "f23127aaf6c562377cd54927f6876959da54475c1d142416cf75208a0f063bf7",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT14.0.3/VGDD2-Fan-Mod-DZ-BT14.0.3-fix-for-DZ-BT14.0.0-and-DZ-BT14.0.1-and-DZ-BT14.0.2.zip",
      "from": [
       "DZ-BT14.0.0",
-      "DZ-BT14.0.1"
+      "DZ-BT14.0.1",
+      "DZ-BT14.0.2"
      ]
     },
     {
      "kind": "update",
-     "name": "VGDD2-Fan-Mod-DZ-BT14.0.2-update-from-DZ-BT13.5.0.zip",
-     "size": 210596419,
-     "sha256": "f18676c80e01db51842eab55e95f3a6d14e78b27473ec04e0b1d0b7f1ee5d347",
-     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT14.0.2/VGDD2-Fan-Mod-DZ-BT14.0.2-update-from-DZ-BT13.5.0.zip",
+     "name": "VGDD2-Fan-Mod-DZ-BT14.0.3-update-from-DZ-BT13.5.0.zip",
+     "size": 222886173,
+     "sha256": "ca28d51496ef40126872d9a21c87abe1d9124e379aa500455210afeb0a43fe7e",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT14.0.3/VGDD2-Fan-Mod-DZ-BT14.0.3-update-from-DZ-BT13.5.0.zip",
      "from": [
       "DZ-BT13.5.0",
       "DZ-BT13.5.1",
@@ -95,7 +97,8 @@
       "DZ-BT13.5.6",
       "DZ-BT13.5.7",
       "DZ-BT14.0.0",
-      "DZ-BT14.0.1"
+      "DZ-BT14.0.1",
+      "DZ-BT14.0.2"
      ]
     }
    ]
@@ -124,5 +127,5 @@
    ]
   }
  },
- "sig": "95bd6541f709449f8ea421d06c5c3d9b5330721bfcd7c6896caa08de4ed1fd79830bd285aa13f1437987fc2a40376102cc9b4b0e2e5d2600a4dc1d216346a502"
+ "sig": "403d7141a5833dd835ffbb6535edb701a9c061fdd7e3dd1c77930ae35ca7f0de3a82a9c8394d351d4d6e3e514f5026d057b2a2502201291fdfad44ce6386e109"
 }
