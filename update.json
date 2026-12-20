@@ -1,6 +1,6 @@
 {
  "format": 1,
- "written": "2026-12-19T11:39:02Z",
+ "written": "2026-12-20T07:32:48Z",
  "repo": "IyakoKumoko/VGDD2-Fan-Mod-Releases",
  "channels": {
   "beta": {
@@ -116,28 +116,30 @@
    ]
   },
   "stable": {
-   "version": "DZ-BT11.3.2",
-   "tag": "DZ-BT11.3.2",
-   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT11.3.2",
+   "version": "DZ-LBT02.4.0",
+   "tag": "DZ-LBT02.4.0",
+   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-LBT02.4.0",
    "known": [
     "DZ-BT11.3.0",
-    "DZ-BT11.3.1"
+    "DZ-BT11.3.1",
+    "DZ-BT11.3.2"
    ],
-   "lobby_tag": "dd2fan.97",
+   "lobby_tag": "dd2fan.96",
    "zips": [
     {
      "kind": "update",
-     "name": "VGDD2-Fan-Mod-DZ-BT11.3.2-update-from-DZ-BT11.3.0.zip",
-     "size": 160359088,
-     "sha256": "a959b1dbcd04b8637af4b9fe435485a5fb63e90affc32af86828358ee4386765",
-     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT11.3.2/VGDD2-Fan-Mod-DZ-BT11.3.2-update-from-DZ-BT11.3.0.zip",
+     "name": "VGDD2-Fan-Mod-DZ-LBT02.4.0-update-from-DZ-BT11.3.0.zip",
+     "size": 1626045892,
+     "sha256": "87ee63a04de0b453c0c7503cd40df68fe6f7ea147174d7ffd408a2d8eb87ed2e",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-LBT02.4.0/VGDD2-Fan-Mod-DZ-LBT02.4.0-update-from-DZ-BT11.3.0.zip",
      "from": [
       "DZ-BT11.3.0",
-      "DZ-BT11.3.1"
+      "DZ-BT11.3.1",
+      "DZ-BT11.3.2"
      ]
     }
    ]
   }
  },
- "sig": "59bf5d3dbe4f654293b73cf25e663110d09b1c002ebcb531f67fec188b1ee358e79a1e980944eb49f1956e5a6f35de3527ead8361ca03695433e8a81d6ad8406"
+ "sig": "d9f152ce50b2f2505a08546138496af57df4b401672dd63a6cd7bd1d55f29c634fe7a0fdfb712ed59962e1173584bef494f329adfde506cb609271a70b32b009"
 }
