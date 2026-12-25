@@ -1,0 +1,16 @@
+{
+ "format": 1,
+ "poll": {
+  "id": "s3-vl-rules",
+  "title": "Ranked Season 3 rules",
+  "question": "Use VL's Overtrigger and PG rules in Season 3?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "min_games": 10,
+  "season": "S2",
+  "opens": 1798168595,
+  "closes": 1798736340
+ }
+}
