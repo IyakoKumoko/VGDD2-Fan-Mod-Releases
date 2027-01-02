@@ -1,12 +1,12 @@
 {
  "format": 1,
- "written": "2027-01-01T09:35:22Z",
+ "written": "2027-01-02T04:10:07Z",
  "repo": "IyakoKumoko/VGDD2-Fan-Mod-Releases",
  "channels": {
   "beta": {
-   "version": "DZ-BT14.4.0",
-   "tag": "DZ-BT14.4.0",
-   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT14.4.0",
+   "version": "DZ-BT14.4.1",
+   "tag": "DZ-BT14.4.1",
+   "page": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/tag/DZ-BT14.4.1",
    "known": [
     "DZ-BT12.0.1",
     "DZ-BT12.1.0",
@@ -81,33 +81,35 @@
     "DZ-BT14.2.2",
     "DZ-BT14.2.3",
     "DZ-BT14.2.4",
-    "DZ-BT14.3.0"
+    "DZ-BT14.3.0",
+    "DZ-BT14.4.0"
    ],
-   "lobby_tag": "dd2fan.26",
+   "lobby_tag": "dd2fan.27",
    "zips": [
     {
      "kind": "fix",
-     "name": "DZ-BT14.4.0-fix.zip",
-     "size": 646094912,
-     "sha256": "65462d08bf97ed8f08197b9090012670e84e63057c67ecf23a0ad7c50cab2c59",
-     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT14.4.0/VGDD2-Fan-Mod-DZ-BT14.4.0-fix-for-DZ-BT14.3.0.zip",
+     "name": "DZ-BT14.4.1-fix.zip",
+     "size": 37124720,
+     "sha256": "e214ac893bbfee4c5c5725fd1a05cdaedbbd076e99917bdf57a606ec7730f2d0",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT14.4.1/VGDD2-Fan-Mod-DZ-BT14.4.1-fix-for-DZ-BT14.4.0.zip",
      "from": [
-      "DZ-BT14.3.0"
+      "DZ-BT14.4.0"
      ]
     },
     {
      "kind": "update",
-     "name": "DZ-BT14.4.0-update.zip",
-     "size": 692977067,
-     "sha256": "ba4f9b82e67aac9846b2d7d407bd921006aa35eb796969caa6b453f883aee647",
-     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT14.4.0/VGDD2-Fan-Mod-DZ-BT14.4.0-update-from-DZ-BT14.2.0.zip",
+     "name": "DZ-BT14.4.1-update.zip",
+     "size": 693039086,
+     "sha256": "0388b1447de22226496c277bf6f63299f91b63f73610008f85a4787fe6248c3e",
+     "url": "https://github.com/IyakoKumoko/VGDD2-Fan-Mod-Releases/releases/download/DZ-BT14.4.1/VGDD2-Fan-Mod-DZ-BT14.4.1-update-from-DZ-BT14.2.0.zip",
      "from": [
       "DZ-BT14.2.0",
       "DZ-BT14.2.1",
       "DZ-BT14.2.2",
       "DZ-BT14.2.3",
       "DZ-BT14.2.4",
-      "DZ-BT14.3.0"
+      "DZ-BT14.3.0",
+      "DZ-BT14.4.0"
      ]
     }
    ]
@@ -138,5 +140,5 @@
    ]
   }
  },
- "sig": "0709e30a99ae8eaec8596d08c759b617e363e6e53186ad7ca58413ca2d14944315fccfd4ce2f5550d64b64125dae3bc0cea03c7e491970a3bcfd59ec1eae7a01"
+ "sig": "16270ebe6de5beea63426e7650859fae3f7f44a7207d3c22a7aa7c73e4594648cec4ee51956abaa8d9fa227f5074b5b0dc9000b892cde63117fb3f3c52f39205"
 }
